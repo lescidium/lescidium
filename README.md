@@ -9,4 +9,3 @@ Python, TypeScript/React, AWS (ECS, Fargate, RDS, Lambda), Docker, Terraform, Po
 
 ## Contact
 - LinkedIn: [linkedin.com/in/kenny-haak](https://www.linkedin.com/in/kenny-haak)
-- Email: [kenny_haak@live.com](mailto:kenny_haak@live.com)
